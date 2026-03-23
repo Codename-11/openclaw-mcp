@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Claude Code to talk to OpenClaw AI agents",
+  "main": "dist/index.js",
+  "bin": {
+    "openclaw-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
